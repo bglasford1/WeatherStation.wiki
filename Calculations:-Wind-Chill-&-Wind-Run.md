@@ -1,4 +1,4 @@
-The wind chill is the new National Weather Service Wind Chill Temperature (WCT) Index they implemented in 2001.  The formula is as follows:
+The **Wind Chill** is the new National Weather Service Wind Chill Temperature (WCT) Index they implemented in 2001.  The formula is as follows:
 
 Specifically, the new WCT Index:
 
@@ -15,3 +15,5 @@ where
 V = Wind Speed in mph
 T = Air Temperature in deg. F
 Twc= windchill 
+
+The **Wind Run** is a total amount of wind that passes the wether station in a given day.  The units are miles of wind.  The wind speed in miles per hour for a given archive interval, in this case 5 minutes, is multiplied 5 minutes and then divided by 60 minutes to give the miles of wind that passed for the 5 minute interval.  
